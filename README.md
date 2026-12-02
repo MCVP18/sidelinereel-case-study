@@ -11,7 +11,7 @@ SidelineReel is part of the Ajaia product suite ([ajaia.ai](https://ajaia.ai)).
 | `sidelinereel-clip-check.html` | The working prototype, as a single file. |
 | `README.md` | This file. |
 
-**Prototype link:** https://claude.ai/artifact/GU93bgX3wqC4dVkdr32YTi
+**Prototype link:** https://mcvp18.github.io/sidelinereel-case-study/
 
 ## The decision in one paragraph
 
